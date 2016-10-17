@@ -1,4 +1,3 @@
 # Example App
 
-* -
-* -
+* TBD
